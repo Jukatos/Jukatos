@@ -5,7 +5,7 @@
 </p>
 
 ### Hey, I'm Keith Felices 👋
-Full-stack engineer building **[what you're building]**. Currently learning **[thing]**.
+I build things for the web with Python, JavaScript, HTML and CSS. Right now I'm working on side projects, sharpening my skills, and shipping something new whenever I can.
 
 <p align="center">
   <img src="https://img.shields.io/badge/HTML-0a1f1c?style=for-the-badge&logo=html5&logoColor=2fe0b5"/>
