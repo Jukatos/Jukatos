@@ -20,4 +20,4 @@ Full-stack engineer building **[what you're building]**. Currently learning **[t
 </p>
 
 ### Reach me
-[github.com/Jukatos](https://github.com/Jukatos) · [email](keithfelices@gmail.com)
+[github.com/Jukatos](https://github.com/Jukatos) · [email](mail:keithfelices@gmail.com)
