@@ -23,4 +23,4 @@ Full-stack engineer building **[what you're building]**. Currently learning **[t
 Pin your best 4–6 repos on your profile (**Customize your pins**).
 
 ### Reach me
-[github.com/Jukatos](https://github.com/Jukatos) · [LinkedIn](#) · [email](mailto:you@example.com)
+[github.com/Jukatos](https://github.com/Jukatos) · [email](mailto:keithfelices@gmail.com)
