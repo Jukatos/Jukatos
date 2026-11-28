@@ -19,8 +19,5 @@ Full-stack engineer building **[what you're building]**. Currently learning **[t
   <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jukatos&layout=compact&hide_border=true&bg_color=050d0b&title_color=2fe0b5&text_color=b7f5e4"/>
 </p>
 
-### Featured work
-Pin your best 4–6 repos on your profile (**Customize your pins**).
-
 ### Reach me
-[github.com/Jukatos](https://github.com/Jukatos) · [email](mailto:keithfelices@gmail.com)
+[github.com/Jukatos](https://github.com/Jukatos) · [email](keithfelices@gmail.com)
